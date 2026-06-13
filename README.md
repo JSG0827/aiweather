@@ -1,0 +1,2 @@
+# aiweather
+AI weather program
